@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('./styles/aside.css');
+
+:root {
+    --background-color: #211727;
+    --text-color: #E1E1E1;
+    --primary-color: #FD7BF0;
+    --secondary-color: #888888;
+    --tag-color: #171D1F;
+    --font-family: 'Prompt', sans-serif;
+    --itens-background: #171D1F;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: var(--font-family);
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height: 100vh;
+    gap: 1.6875rem;
+    padding: 3.5rem 0;
+}
